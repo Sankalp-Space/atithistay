@@ -202,7 +202,6 @@ main {
   border-radius: 22px;
   overflow: hidden;
   min-height: clamp(360px, 63vh, 650px);
-  box-shadow: 0 30px 60px rgba(18, 46, 39, 0.2);
 }
 
 .hero-visual img {
